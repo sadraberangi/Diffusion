@@ -56,14 +56,7 @@ Config(
     class_emb_dim=128,
 )
 ```
----
 
-## 📊 Logging & Checkpoints
-- **TensorBoard** logs go to `runs/`.
-- Checkpoints are written to `checkpoints/` (e.g., `diffusion_model_epoch_200.pth`).
-- A typical training loop logs step/epoch loss and saves samples periodically.
-
----
 
 ## ⚠️ Limitations & TODO
 - **Compute**: Limited GPU meant fewer epochs / lower base channels than ideal.
